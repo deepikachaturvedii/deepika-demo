@@ -1,3 +1,2 @@
 # deepika-demo
-This is my first git repository
-author- deepika 
+This is my first git repository. 
